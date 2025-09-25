@@ -1,11 +1,18 @@
 <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		%sveltekit.head%
-	</head>
-	<body data-sveltekit-preload-data="hover">
-		<div style="display: contents">%sveltekit.body%</div>
-	</body>
+<html lang="en-US">
+
+<head>
+	<meta charset="utf-8" />
+	<link rel="icon" href="%sveltekit.assets%/favicon.png" />
+	<meta name="description"
+		content="Welcome to the University of Florida's ColorStack chapter. ColorStack's mission is to increase the number of Black and Latinx Computer Science graduates that go on to start rewarding technical careers." />
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	%sveltekit.head%
+</head>
+
+<body data-sveltekit-preload-data="hover" class="flex flex-col min-h-screen w-full bg-body-background-blue">
+	<div style="display: contents">%sveltekit.body%</div>
+</body>
+
 </html>
